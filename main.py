@@ -10,7 +10,7 @@ def gcd_euclidean(a, b):
         a, b = b, a % b
     return a
 
-
+""
 def main():
     print("Алгоритм Евклида - нахождение НОД двух чисел")
     print("=" * 40)
